@@ -1,10 +1,6 @@
-
-FROM tomcat:10.1-jdk17-temurin
-
-RUN rm -rf /usr/local/tomcat/webapps/*
-
-COPY target/maven-demo-1.0.jar /usr/local/tomcat/webapps/ROOT.jar
-
+FROM eclipse-temurin:17-jdk-alpine
+WORKDIR /app
+COPY target/*.jar app.jar
 EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "/app/app.jar"]
 
-CMD ["catalina.sh", "run"]
