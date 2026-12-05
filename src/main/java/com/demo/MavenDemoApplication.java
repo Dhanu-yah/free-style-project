@@ -1,13 +1,13 @@
-@SpringBootApplication
-public class MavenDemoApplication extends SpringBootServletInitializer {
+package com.demo;
 
-    @Override
-    protected SpringApplicationBuilder configure(
-            SpringApplicationBuilder application) {
-        return application.sources(MavenDemoApplication.class);
-    }
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MavenDemoApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(MavenDemoApplication.class, args);
     }
+
 }
